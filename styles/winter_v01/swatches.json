@@ -1,0 +1,18 @@
+{
+  "mode": "sRGB / guidance, not strict paint IDs",
+  "source": "Bus K / S sample medians + mint, gold and accents matched to uniform design",
+  "colors": {
+    "skin": "#fef0e3",
+    "skin_shadow": "#ffc5b8",
+    "peach": "#fed1b6",
+    "indigo": "#5c5b89",
+    "uniform": "#6c3d46",
+    "uniform_shadow": "#532835",
+    "scarf_red": "#b9565f",
+    "scarf_mint": "#79babb",
+    "collar": "#fbf9fd",
+    "cardigan": "#dfcec0",
+    "gold": "#c9a363",
+    "waist": "#4f5064"
+  }
+}

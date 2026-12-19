@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "status": "review",
+  "scope": "103 / winter_v01",
+  "characters": [
+    {
+      "id": "character/kaho/winter",
+      "height_cm": 155,
+      "record": "characters/kaho/winter/identity.json"
+    },
+    {
+      "id": "character/kozue/winter",
+      "height_cm": 167,
+      "record": "characters/kozue/winter/identity.json"
+    },
+    {
+      "id": "character/sayaka/winter",
+      "height_cm": 157,
+      "record": "characters/sayaka/winter/identity.json"
+    },
+    {
+      "id": "character/tsuzuri/winter",
+      "height_cm": 171,
+      "record": "characters/tsuzuri/winter/identity.json"
+    },
+    {
+      "id": "character/rurino/winter",
+      "height_cm": 151,
+      "record": "characters/rurino/winter/identity.json"
+    },
+    {
+      "id": "character/megumi/winter",
+      "height_cm": 160,
+      "record": "characters/megumi/winter/identity.json"
+    }
+  ],
+  "styles": [
+    {
+      "id": "style/winter_v01",
+      "colors": "styles/winter_v01/swatches.json",
+      "preview": "styles/winter_v01/palette.png",
+      "sha256": "dceabeaf9d45a97d21638ad7bc50d19cfc65ff330cb734414cd4f7869341db68",
+      "source": "根据冬服 v01 的 12 个指导色值排版，仅作内部核色，不含示例原稿。"
+    }
+  ]
+}
