@@ -1,0 +1,81 @@
+{
+  "id": "kaho",
+  "name": "日野下 花帆",
+  "roman": "Hinoshita Kaho",
+  "height_cm": 155,
+  "scarf": "red",
+  "socks": "black_calf",
+  "source_sha256": "5e7b26ca15d8f001b601e3539bc94050ea822a094cc7c40d5ee4a4feb3087939",
+  "gaze_three_quarter": "left",
+  "gaze_profile": "left",
+  "original_crown_y": 60,
+  "uniform_before": [
+    112,
+    60,
+    68
+  ],
+  "uniform_after": [
+    108,
+    61,
+    70
+  ],
+  "frames": {
+    "front": {
+      "box": [
+        47,
+        56,
+        357,
+        1228
+      ],
+      "offset": [
+        53,
+        38
+      ]
+    },
+    "back": {
+      "box": [
+        393,
+        60,
+        702,
+        1228
+      ],
+      "offset": [
+        53,
+        40
+      ]
+    },
+    "three_quarter": {
+      "box": [
+        750,
+        57,
+        1220,
+        584
+      ],
+      "offset": [
+        53,
+        56
+      ]
+    },
+    "profile": {
+      "box": [
+        759,
+        644,
+        1216,
+        1201
+      ],
+      "offset": [
+        59,
+        41
+      ]
+    }
+  },
+  "revision": "02 / approved",
+  "extra": "Independent portrait from the separate head model, not an enlargement of the full-body drawing.",
+  "source_head_sha256": "4f6bf6a6a092c11dc385c60fae0cd05d90d2a2dfde4f929fef547b0b0bf54038",
+  "head_front_source_box": [
+    0,
+    0,
+    887,
+    887
+  ]
+}

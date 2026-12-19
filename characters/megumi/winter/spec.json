@@ -1,0 +1,81 @@
+{
+  "id": "megumi",
+  "name": "藤島 慈",
+  "roman": "Fujishima Megumi",
+  "height_cm": 160,
+  "scarf": "mint",
+  "socks": "white_ankle",
+  "source_sha256": "ad62edc0d565922421732d0e68f4d23617b0e6888952accc2afd18cb5c6ff328",
+  "gaze_three_quarter": "right",
+  "gaze_profile": "right",
+  "original_crown_y": 63,
+  "uniform_before": [
+    112,
+    61,
+    73
+  ],
+  "uniform_after": [
+    108,
+    61,
+    70
+  ],
+  "frames": {
+    "front": {
+      "box": [
+        29,
+        60,
+        366,
+        1216
+      ],
+      "offset": [
+        39,
+        46
+      ]
+    },
+    "back": {
+      "box": [
+        383,
+        63,
+        718,
+        1216
+      ],
+      "offset": [
+        40,
+        47
+      ]
+    },
+    "three_quarter": {
+      "box": [
+        736,
+        60,
+        1237,
+        603
+      ],
+      "offset": [
+        37,
+        48
+      ]
+    },
+    "profile": {
+      "box": [
+        730,
+        656,
+        1220,
+        1203
+      ],
+      "offset": [
+        43,
+        46
+      ]
+    }
+  },
+  "revision": "02 / approved",
+  "extra": "Independent portrait from the separate head model, not an enlargement of the full-body drawing.",
+  "source_head_sha256": "a75be71c9ebdb82ac6926da8330d340b978e98499883d050afb1429771ea352f",
+  "head_front_source_box": [
+    1448,
+    0,
+    2172,
+    724
+  ]
+}

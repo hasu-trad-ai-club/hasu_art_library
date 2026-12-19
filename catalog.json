@@ -1,39 +1,110 @@
 {
   "schema": 1,
-  "status": "review",
-  "scope": "103 / winter_v01",
+  "status": "approved",
+  "scope": "103 / winter_v02",
+  "revision": "winter_v02",
+  "reviewer": "项目负责人（六人冬服设定内审）",
+  "confirmed_on": "2026-12-20",
+  "allowed_use": "团队私有仓内的 103 期人设、作画与校对。非官方设定，未授权公开分发。",
+  "source": "103 期冬服 v02。GPT Image 重绘、白底整理与局部校色；参考剧场版五官和线色，造型依据 103 期冬服。瑠璃乃沿用已确认的独立 v02。",
+  "parent": {
+    "scope": "103 / winter_v01",
+    "commit": "3db768d260c4dbedbcbaeb664efef8bd335c9c24",
+    "assets": "六人校对卡与指导色。未收录旧版人物图片。"
+  },
   "characters": [
     {
       "id": "character/kaho/winter",
       "height_cm": 155,
-      "record": "characters/kaho/winter/identity.json"
+      "record": "characters/kaho/winter/identity.json",
+      "spec": "characters/kaho/winter/spec.json",
+      "sheet": "characters/kaho/winter/sheet.png",
+      "views": {
+        "head_front": "characters/kaho/winter/head_front.png",
+        "three_quarter": "characters/kaho/winter/three_quarter.png",
+        "profile": "characters/kaho/winter/profile.png",
+        "back": "characters/kaho/winter/back.png",
+        "front": "characters/kaho/winter/front.png"
+      }
     },
     {
       "id": "character/kozue/winter",
       "height_cm": 167,
-      "record": "characters/kozue/winter/identity.json"
+      "record": "characters/kozue/winter/identity.json",
+      "spec": "characters/kozue/winter/spec.json",
+      "sheet": "characters/kozue/winter/sheet.png",
+      "views": {
+        "head_front": "characters/kozue/winter/head_front.png",
+        "three_quarter": "characters/kozue/winter/three_quarter.png",
+        "profile": "characters/kozue/winter/profile.png",
+        "back": "characters/kozue/winter/back.png",
+        "front": "characters/kozue/winter/front.png"
+      }
     },
     {
       "id": "character/sayaka/winter",
       "height_cm": 157,
-      "record": "characters/sayaka/winter/identity.json"
+      "record": "characters/sayaka/winter/identity.json",
+      "spec": "characters/sayaka/winter/spec.json",
+      "sheet": "characters/sayaka/winter/sheet.png",
+      "views": {
+        "head_front": "characters/sayaka/winter/head_front.png",
+        "three_quarter": "characters/sayaka/winter/three_quarter.png",
+        "profile": "characters/sayaka/winter/profile.png",
+        "back": "characters/sayaka/winter/back.png",
+        "front": "characters/sayaka/winter/front.png"
+      }
     },
     {
       "id": "character/tsuzuri/winter",
       "height_cm": 171,
-      "record": "characters/tsuzuri/winter/identity.json"
+      "record": "characters/tsuzuri/winter/identity.json",
+      "spec": "characters/tsuzuri/winter/spec.json",
+      "sheet": "characters/tsuzuri/winter/sheet.png",
+      "views": {
+        "head_front": "characters/tsuzuri/winter/head_front.png",
+        "three_quarter": "characters/tsuzuri/winter/three_quarter.png",
+        "profile": "characters/tsuzuri/winter/profile.png",
+        "back": "characters/tsuzuri/winter/back.png",
+        "front": "characters/tsuzuri/winter/front.png"
+      }
     },
     {
       "id": "character/rurino/winter",
       "height_cm": 151,
-      "record": "characters/rurino/winter/identity.json"
+      "record": "characters/rurino/winter/identity.json",
+      "spec": "characters/rurino/winter/spec.json",
+      "sheet": "characters/rurino/winter/sheet.png",
+      "views": {
+        "head_front": "characters/rurino/winter/head_front.png",
+        "three_quarter": "characters/rurino/winter/three_quarter.png",
+        "profile": "characters/rurino/winter/profile.png",
+        "back": "characters/rurino/winter/back.png",
+        "front": "characters/rurino/winter/front.png"
+      }
     },
     {
       "id": "character/megumi/winter",
       "height_cm": 160,
-      "record": "characters/megumi/winter/identity.json"
+      "record": "characters/megumi/winter/identity.json",
+      "spec": "characters/megumi/winter/spec.json",
+      "sheet": "characters/megumi/winter/sheet.png",
+      "views": {
+        "head_front": "characters/megumi/winter/head_front.png",
+        "three_quarter": "characters/megumi/winter/three_quarter.png",
+        "profile": "characters/megumi/winter/profile.png",
+        "back": "characters/megumi/winter/back.png",
+        "front": "characters/megumi/winter/front.png"
+      }
     }
   ],
+  "boards": {
+    "portraits": "styles/winter_v02/portraits.png",
+    "faces": "styles/winter_v02/faces.png",
+    "lineup": "styles/winter_v02/lineup.png",
+    "backs": "styles/winter_v02/backs.png",
+    "cast": "styles/winter_v02/cast.png"
+  },
   "styles": [
     {
       "id": "style/winter_v01",

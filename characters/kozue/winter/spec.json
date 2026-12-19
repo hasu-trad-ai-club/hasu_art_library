@@ -1,0 +1,81 @@
+{
+  "id": "kozue",
+  "name": "乙宗 梢",
+  "roman": "Otomune Kozue",
+  "height_cm": 167,
+  "scarf": "mint",
+  "socks": "white_calf",
+  "source_sha256": "10997d77feca4b0a1de51b84083a6f899a62e9c10a2002c9980dbf8bd400dbd4",
+  "gaze_three_quarter": "right",
+  "gaze_profile": "right",
+  "original_crown_y": 55,
+  "uniform_before": [
+    112,
+    60,
+    74
+  ],
+  "uniform_after": [
+    108,
+    61,
+    70
+  ],
+  "frames": {
+    "front": {
+      "box": [
+        59,
+        37,
+        366,
+        1221
+      ],
+      "offset": [
+        54,
+        32
+      ]
+    },
+    "back": {
+      "box": [
+        411,
+        36,
+        719,
+        1221
+      ],
+      "offset": [
+        54,
+        31
+      ]
+    },
+    "three_quarter": {
+      "box": [
+        769,
+        49,
+        1199,
+        584
+      ],
+      "offset": [
+        73,
+        52
+      ]
+    },
+    "profile": {
+      "box": [
+        755,
+        633,
+        1191,
+        1205
+      ],
+      "offset": [
+        70,
+        34
+      ]
+    }
+  },
+  "revision": "02 / approved",
+  "extra": "Independent portrait from the separate head model, not an enlargement of the full-body drawing.",
+  "source_head_sha256": "a75be71c9ebdb82ac6926da8330d340b978e98499883d050afb1429771ea352f",
+  "head_front_source_box": [
+    0,
+    0,
+    724,
+    724
+  ]
+}
