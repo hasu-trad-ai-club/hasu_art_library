@@ -1,0 +1,75 @@
+{
+  "id": "rurino",
+  "name": "大沢 瑠璃乃",
+  "roman": "Osawa Rurino",
+  "height_cm": 151,
+  "scarf": "red",
+  "socks": "white_calf",
+  "source_sha256": "6f3c71a948ba455d352fb781a77e47a31f7059a9d21cfe8b72cc0d39ca00f0a5",
+  "gaze_three_quarter": "left",
+  "gaze_profile": "left",
+  "original_crown_y": 74,
+  "uniform_before": [
+    109,
+    59,
+    69
+  ],
+  "uniform_after": [
+    108,
+    60,
+    70
+  ],
+  "frames": {
+    "front": {
+      "box": [
+        16,
+        71,
+        370,
+        1212
+      ],
+      "offset": [
+        31,
+        53
+      ]
+    },
+    "back": {
+      "box": [
+        387,
+        53,
+        743,
+        1212
+      ],
+      "offset": [
+        30,
+        44
+      ]
+    },
+    "three_quarter": {
+      "box": [
+        771,
+        82,
+        1231,
+        540
+      ],
+      "offset": [
+        58,
+        91
+      ]
+    },
+    "profile": {
+      "box": [
+        785,
+        672,
+        1217,
+        1166
+      ],
+      "offset": [
+        72,
+        73
+      ]
+    }
+  },
+  "source_head_sha256": "eca3f20743a415288861701b0ad1da4b27cfde67868888ee7bf2f291e6ec9517",
+  "revision": "02 / approved",
+  "extra": "head_front.png is a standalone front portrait derived from the separate face master."
+}

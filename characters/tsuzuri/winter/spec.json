@@ -1,0 +1,81 @@
+{
+  "id": "tsuzuri",
+  "name": "夕霧 綴理",
+  "roman": "Yugiri Tsuzuri",
+  "height_cm": 171,
+  "scarf": "mint",
+  "socks": "black_over_knee",
+  "source_sha256": "d7f887ecec9b7535b432fe7ea1cacac2ac2e4fa8b9a49a0f3fea9fa1ad7a2240",
+  "gaze_three_quarter": "left",
+  "gaze_profile": "left",
+  "original_crown_y": 56,
+  "uniform_before": [
+    110,
+    64,
+    72
+  ],
+  "uniform_after": [
+    108,
+    61,
+    70
+  ],
+  "frames": {
+    "front": {
+      "box": [
+        37,
+        53,
+        342,
+        1232
+      ],
+      "offset": [
+        55,
+        34
+      ]
+    },
+    "back": {
+      "box": [
+        384,
+        55,
+        692,
+        1232
+      ],
+      "offset": [
+        54,
+        35
+      ]
+    },
+    "three_quarter": {
+      "box": [
+        767,
+        29,
+        1220,
+        619
+      ],
+      "offset": [
+        61,
+        25
+      ]
+    },
+    "profile": {
+      "box": [
+        783,
+        637,
+        1204,
+        1231
+      ],
+      "offset": [
+        77,
+        23
+      ]
+    }
+  },
+  "revision": "02 / approved",
+  "extra": "Independent portrait from the separate head model, not an enlargement of the full-body drawing.",
+  "source_head_sha256": "a75be71c9ebdb82ac6926da8330d340b978e98499883d050afb1429771ea352f",
+  "head_front_source_box": [
+    724,
+    0,
+    1448,
+    724
+  ]
+}

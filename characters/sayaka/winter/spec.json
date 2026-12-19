@@ -1,0 +1,81 @@
+{
+  "id": "sayaka",
+  "name": "村野 さやか",
+  "roman": "Murano Sayaka",
+  "height_cm": 157,
+  "scarf": "red",
+  "socks": "black_calf",
+  "source_sha256": "7534ec476c4a26230271c6499215419bd9ad15681a3018464f83d7d98924a4c0",
+  "gaze_three_quarter": "left",
+  "gaze_profile": "right",
+  "original_crown_y": 55,
+  "uniform_before": [
+    117,
+    63,
+    74
+  ],
+  "uniform_after": [
+    108,
+    61,
+    70
+  ],
+  "frames": {
+    "front": {
+      "box": [
+        27,
+        52,
+        361,
+        1213
+      ],
+      "offset": [
+        41,
+        43
+      ]
+    },
+    "back": {
+      "box": [
+        377,
+        53,
+        706,
+        1213
+      ],
+      "offset": [
+        43,
+        44
+      ]
+    },
+    "three_quarter": {
+      "box": [
+        784,
+        35,
+        1217,
+        601
+      ],
+      "offset": [
+        71,
+        37
+      ]
+    },
+    "profile": {
+      "box": [
+        798,
+        649,
+        1161,
+        1213
+      ],
+      "offset": [
+        106,
+        38
+      ]
+    }
+  },
+  "revision": "02 / approved",
+  "extra": "Independent portrait from the separate head model, not an enlargement of the full-body drawing.",
+  "source_head_sha256": "4f6bf6a6a092c11dc385c60fae0cd05d90d2a2dfde4f929fef547b0b0bf54038",
+  "head_front_source_box": [
+    887,
+    0,
+    1774,
+    887
+  ]
+}
