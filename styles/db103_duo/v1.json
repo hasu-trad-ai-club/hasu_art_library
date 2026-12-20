@@ -1,0 +1,51 @@
+{
+  "schema": "hasu.reference-set/v1",
+  "id": "db103_duo/v1",
+  "status": "reference-only",
+  "scope": "103 期 Dream Believers · 花帆与梢。沿用 B03 人物原稿的五张原始输入与顺序，绝不串接后续生成图。仅登记仓外素材，不表示新原画已审定或授权分发。",
+  "identity": "画左为日野下花帆，个子稍矮，杏桃色齐肩发、弧形刘海、双鬓各一枚浅水蓝兔耳发夹，薄荷青绿眼，琥珀黄胸针。画右为乙宗梢，黄绿眼，藤紫色高侧马尾扎在本人右侧（正面看在画左），马尾根部有红山茶、绿叶和单束浅绿穗，祖母绿胸针。两人都穿 103 期 Dream Believers 演出服：斜戴梅褐色金边贝雷帽，浅樱粉连肩长袖，领口和袖口是酒红色配细金色波纹边，青蓝细金纹双垂带领结。",
+  "references": [
+    {
+      "slot": "left_face",
+      "role": "只看中间的花帆，取歌唱时的脸型、杏桃发束、青绿眼和台上光色。不照搬原服装、手势或旁人。",
+      "file": "datasets/style_movie/m02000_0237.jpg",
+      "sha256": "e1140d4aa97a817b009b999043b38e7df4a7191a503fc1232afcae1bcc9c5889"
+    },
+    {
+      "slot": "right_face",
+      "role": "只看中间的梢，取五官、侧马尾与山茶发饰。不借用日常衣着、闭口表情及旁人。",
+      "file": "datasets/style_movie/m02000_0188.jpg",
+      "sha256": "d155310e742cfcc139b562a63ca4a65f843bfb0f8a03e0b49500448ebce2f4ac"
+    },
+    {
+      "slot": "light_and_ink",
+      "role": "只看双人暗场的线色、面部色影、景深和冷色轮廓光。不要画图中两个人，不继承她们的服装、视线或构图。",
+      "file": "datasets/style_movie/m02000_0221.jpg",
+      "sha256": "974d260a78dbb507e161d11ba53d0ace9222bbc85ddec2ef7dbebdadc1e0f416"
+    },
+    {
+      "slot": "left_costume",
+      "role": "只按花帆演出服定稿核对贝雷帽、发夹、领结、琥珀黄胸针和衣装结构；不取站姿、白底和设定图光色。",
+      "file": "assets/hasu103/dream_believers_v01/characters/kaho/front.png",
+      "sha256": "dc4f1e9ca005a75b80ee0e0bcf283f3df14bdfd6915b6255392ef0c37f4b3a73"
+    },
+    {
+      "slot": "right_costume",
+      "role": "只按梢演出服定稿核对贝雷帽、发饰、领结、祖母绿胸针和衣装结构；不取站姿、白底和设定图光色。",
+      "file": "assets/hasu103/dream_believers_v01/characters/kozue/front.png",
+      "sha256": "06641edd2be80c3ece2495166507214c156160f117181d7500d7a63868641533"
+    }
+  ],
+  "review_only": [
+    {
+      "label": "B03 · GPT Image 人物原稿（只比对，不作为第六张输入）",
+      "file": "clips/llll_op/db103_movie_style/B03_Kaho_Kozue_01.png",
+      "sha256": "6d27bb7b0fc6c52024f1bdf96be89ccade59077fd336987fcdb594d6f500debb"
+    },
+    {
+      "label": "B03 · Hall01 合成稿（只比对，不代替原稿）",
+      "file": "assets/hasu103/db103_hall01_v01/test/B03_Kaho_Kozue_Hall01.png",
+      "sha256": "35ae234de06da805888993c9f06c8ad445ff7c11c59928d91a90aa4753e5acf4"
+    }
+  ]
+}

@@ -2,6 +2,10 @@
 
 跨镜头复用的角色、服装、画风、场景和道具由本仓维护。单镜布局与正式原画归 [103 期作品工程](<https://github.com/hasu-trad-ai-club/event_record_anime_103>)，通用提示词归 [工具链](<https://github.com/hasu-trad-ai-club/hasu_pipeline->)。
 
+**103 期 Dream Believers · 默认现场版 v2**：[画风基准与跨镜复用规则](<styles/db103_fes/README.md>) · [同镜共享四图](<styles/db103_fes/v2.json>)。图 1 由作品仓按拍位选择现场原帧，图 2–5 为本镜时间顺序、主唱五官、剧场线色、慈与两位主唱的演出服。B03 画风已获委托人确认；生成稿不递归喂给下一拍的 GPT Image。
+
+**103 期 Dream Believers · 双人原画 v1**：[五图参考职责与 SHA-256](<styles/db103_duo/v1.json>)。花帆、梢的演出服独立于下方设定。原片与设定图留在仓外，`references` 供生成，`review_only` 中的人物原稿、Hall01 合成稿只供比对。此处只登记参考，并非批准新原画。
+
 **103 期冬服 v02 · 六人人设已确认。** 五官和线色参考剧场版，发型、发饰及制服按 103 期。仅供团队内部制作；人设确认不代表某个镜头已通过，也不授予公开转载许可。
 
 [正脸](<styles/winter_v02/portraits.png>) · [斜面与纯侧](<styles/winter_v02/faces.png>) · [正身比高](<styles/winter_v02/lineup.png>) · [背身](<styles/winter_v02/backs.png>) · [无字合影](<styles/winter_v02/cast.png>) · [素材目录](<catalog.json>)

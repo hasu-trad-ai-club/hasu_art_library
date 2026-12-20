@@ -1,0 +1,34 @@
+{
+  "schema": "hasu.reference-set/v1",
+  "id": "db103_fes/v2",
+  "status": "reference-only",
+  "scope": "本版将拍位对应的 Fes 原始画面置于首位，以下四图在同一镜内共享。三人演出服，不借用历史生成稿。",
+  "identity": "画面从左到右只有藤岛慈、日野下花帆、乙宗梢。慈是后排的棕长发紫眼女孩，无帽，白翻领短袖，层叠青蓝领花与珍珠白胸针，交叉腰绳和白前褶。花帆是杏桃色齐肩发、青绿眼，两鬓各一个浅水蓝兔耳夹，琥珀黄胸针。梢是藤紫高侧马尾扎在本人右侧，红山茶、绿叶和一束浅绿穗，黄绿眼、祖母绿胸针。两位主唱戴梅褐色金边贝雷帽，穿浅樱粉长袖连衣裙，酒红金边圆领和袖口，青蓝金纹领结，细腰带，前襟一列金扣。",
+  "references": [
+    {
+      "slot": "fes_part",
+      "file": "clips/llll_op/db103_movie_style/fes_part_B_v2/timeline.png",
+      "sha256": "74a348b9f5931cb8c2c439647eb051ce14f4f75e22a2973663ee8e67bd6ead95",
+      "role": "同一镜头的九帧，按从左到右、从上到下的时间顺序。只帮助理解推镜、手势的来去和头发的惯性，不混合不同瞬间，只画图1那一拍。"
+    },
+    {
+      "slot": "faces",
+      "file": "clips/llll_op/db103_movie_style/fes_part_B_v2/faces.png",
+      "sha256": "66e30406c6adbc6f6ddb8f9d018d7ef214e4aad8170b344d213f6bbd5bdb7a13",
+      "role": "花帆和梢的剧场版脸部特写，分别在左、右。取脸型、眼睑、瞳孔、刘海与发束，表情按图1，不照搬衣服、姿势或近景。"
+    },
+    {
+      "slot": "light_and_ink",
+      "file": "datasets/style_movie/m02000_0221.jpg",
+      "sha256": "974d260a78dbb507e161d11ba53d0ace9222bbc85ddec2ef7dbebdadc1e0f416",
+      "role": "只看剧场动画的彩色线条、肤色阴影、空气感与细薄轮廓光，不画图中的人或衣服。"
+    },
+    {
+      "slot": "costumes",
+      "file": "clips/llll_op/db103_movie_style/fes_part_B_v2/costumes.png",
+      "sha256": "2ae276d073a9ec861b80659ecc977961070b690ab338dc8e4f3a5a614a84cbf9",
+      "role": "从左到右是慈、花帆、梢的演出服设定。只核对发饰、领结、胸针、裙装和衣袖，不取白底站姿或等大排列。"
+    }
+  ],
+  "review_only": []
+}
