@@ -1,0 +1,76 @@
+{
+  "id": "kaho",
+  "name": "日野下 花帆",
+  "roman": "Hinoshita Kaho",
+  "height_cm": 155,
+  "scarf": "red",
+  "socks": "white_calf",
+  "shoe_toe": "red",
+  "source_sha256": "b3530fde299704756aad31aad8dc3eac5d2b84c5473ee6dcf419f7d34f91255d",
+  "sheet_sha256": "ce9d70f19e83fe77f7401c0da34fa9e793538657353b2beed3cbfcde34a3289b",
+  "gaze_three_quarter": "left",
+  "gaze_profile": "left",
+  "frames": {
+    "front": {
+      "box": [
+        33,
+        48,
+        299,
+        1000
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "back": {
+      "box": [
+        317,
+        50,
+        580,
+        1000
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "three_quarter": {
+      "box": [
+        614,
+        48,
+        995,
+        475
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "profile": {
+      "box": [
+        621,
+        528,
+        991,
+        978
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    }
+  },
+  "revision": "summer_v02 / review",
+  "extra": "Flow v02 four-view sheet; formal head_front generated separately from the approved sheet, not an enlargement of the full-body drawing.",
+  "head_front_source_sha256": "30f8f8782c2d26e1a6e448f198556eed9e2e7e47191dd735bee34863e19c64db",
+  "head_front_box": [
+    14,
+    0,
+    914,
+    1000
+  ],
+  "head_front_size": [
+    576,
+    640
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "purpose": "仅用于同一角色的设定补画，不是初次生成或单镜原画的图序。",
+  "prompt": "characters/tsuzuri/summer/sheet_prompt.txt",
+  "paths_relative_to_repo": [
+    "characters/tsuzuri/summer/head_front.png",
+    "characters/tsuzuri/summer/three_quarter.png",
+    "characters/tsuzuri/summer/profile.png",
+    "characters/tsuzuri/summer/back.png",
+    "characters/tsuzuri/summer/front.png"
+  ],
+  "roles": [
+    "正脸与眼形",
+    "斜面与口型",
+    "纯侧轮廓",
+    "后发与背身",
+    "身材、制服、袜型"
+  ]
+}

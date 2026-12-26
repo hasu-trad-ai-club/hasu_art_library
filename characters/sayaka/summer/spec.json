@@ -1,0 +1,76 @@
+{
+  "id": "sayaka",
+  "name": "村野 さやか",
+  "roman": "Murano Sayaka",
+  "height_cm": 157,
+  "scarf": "red",
+  "socks": "white_calf",
+  "shoe_toe": "red",
+  "source_sha256": "39a6eee2f242aa5ca763588cdebda39c99784155c428fd63d025c20d91398de7",
+  "sheet_sha256": "4f9419586f75cfc7a909babacc387da20604561c41a4069449af22c03a19d407",
+  "gaze_three_quarter": "left",
+  "gaze_profile": "right",
+  "frames": {
+    "front": {
+      "box": [
+        27,
+        44,
+        292,
+        988
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "back": {
+      "box": [
+        309,
+        45,
+        576,
+        988
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "three_quarter": {
+      "box": [
+        642,
+        30,
+        990,
+        490
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "profile": {
+      "box": [
+        654,
+        532,
+        945,
+        988
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    }
+  },
+  "revision": "summer_v02 / review",
+  "extra": "Flow v02 four-view sheet; formal head_front generated separately from the approved sheet, not an enlargement of the full-body drawing.",
+  "head_front_source_sha256": "720d778e7996e30c574bd73c85cf06779312587af37a30167f45b98ffa9bad41",
+  "head_front_box": [
+    14,
+    0,
+    914,
+    1000
+  ],
+  "head_front_size": [
+    576,
+    640
+  ]
+}

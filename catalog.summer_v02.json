@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "status": "review",
+  "scope": "103 / summer_v02",
+  "revision": "summer_v02",
+  "reviewer": "项目负责人（设计方向确认；资产待终审）",
+  "confirmed_on": null,
+  "allowed_use": "团队私有仓内的 103 期人设、作画与校对。非官方设定，未授权公开分发。",
+  "source": "103 期夏服 v02。Flow 管线（gflow-cli / Nano Banana 2.1）生成，参考游戏内官方夏服 3D 模型、Dream Believers 演出服设定和 103 期冬服设定；agy 仅作 3/4 表情参考。正式 head_front 由已确认四视图用 Flow 重拍。白色室内鞋、白袜。",
+  "parent": {
+    "scope": "103 / winter_v02",
+    "commit": "315eeb629258cfd5ba50100e85cc4fd4f3000beb",
+    "assets": "六人冬服 v02 设定与正背、脸部对照。"
+  },
+  "characters": [
+    {
+      "id": "character/kaho/summer",
+      "height_cm": 155,
+      "record": "characters/kaho/summer/identity.json",
+      "spec": "characters/kaho/summer/spec.json",
+      "sheet": "characters/kaho/summer/sheet.png",
+      "views": {
+        "head_front": "characters/kaho/summer/head_front.png",
+        "three_quarter": "characters/kaho/summer/three_quarter.png",
+        "profile": "characters/kaho/summer/profile.png",
+        "back": "characters/kaho/summer/back.png",
+        "front": "characters/kaho/summer/front.png"
+      }
+    },
+    {
+      "id": "character/kozue/summer",
+      "height_cm": 167,
+      "record": "characters/kozue/summer/identity.json",
+      "spec": "characters/kozue/summer/spec.json",
+      "sheet": "characters/kozue/summer/sheet.png",
+      "views": {
+        "head_front": "characters/kozue/summer/head_front.png",
+        "three_quarter": "characters/kozue/summer/three_quarter.png",
+        "profile": "characters/kozue/summer/profile.png",
+        "back": "characters/kozue/summer/back.png",
+        "front": "characters/kozue/summer/front.png"
+      }
+    },
+    {
+      "id": "character/sayaka/summer",
+      "height_cm": 157,
+      "record": "characters/sayaka/summer/identity.json",
+      "spec": "characters/sayaka/summer/spec.json",
+      "sheet": "characters/sayaka/summer/sheet.png",
+      "views": {
+        "head_front": "characters/sayaka/summer/head_front.png",
+        "three_quarter": "characters/sayaka/summer/three_quarter.png",
+        "profile": "characters/sayaka/summer/profile.png",
+        "back": "characters/sayaka/summer/back.png",
+        "front": "characters/sayaka/summer/front.png"
+      }
+    },
+    {
+      "id": "character/tsuzuri/summer",
+      "height_cm": 171,
+      "record": "characters/tsuzuri/summer/identity.json",
+      "spec": "characters/tsuzuri/summer/spec.json",
+      "sheet": "characters/tsuzuri/summer/sheet.png",
+      "views": {
+        "head_front": "characters/tsuzuri/summer/head_front.png",
+        "three_quarter": "characters/tsuzuri/summer/three_quarter.png",
+        "profile": "characters/tsuzuri/summer/profile.png",
+        "back": "characters/tsuzuri/summer/back.png",
+        "front": "characters/tsuzuri/summer/front.png"
+      }
+    },
+    {
+      "id": "character/rurino/summer",
+      "height_cm": 151,
+      "record": "characters/rurino/summer/identity.json",
+      "spec": "characters/rurino/summer/spec.json",
+      "sheet": "characters/rurino/summer/sheet.png",
+      "views": {
+        "head_front": "characters/rurino/summer/head_front.png",
+        "three_quarter": "characters/rurino/summer/three_quarter.png",
+        "profile": "characters/rurino/summer/profile.png",
+        "back": "characters/rurino/summer/back.png",
+        "front": "characters/rurino/summer/front.png"
+      }
+    },
+    {
+      "id": "character/megumi/summer",
+      "height_cm": 160,
+      "record": "characters/megumi/summer/identity.json",
+      "spec": "characters/megumi/summer/spec.json",
+      "sheet": "characters/megumi/summer/sheet.png",
+      "views": {
+        "head_front": "characters/megumi/summer/head_front.png",
+        "three_quarter": "characters/megumi/summer/three_quarter.png",
+        "profile": "characters/megumi/summer/profile.png",
+        "back": "characters/megumi/summer/back.png",
+        "front": "characters/megumi/summer/front.png"
+      }
+    }
+  ],
+  "boards": {
+    "portraits": "styles/summer_v02/portraits.png",
+    "faces": "styles/summer_v02/faces.png",
+    "lineup": "styles/summer_v02/lineup.png",
+    "backs": "styles/summer_v02/backs.png",
+    "cast": "styles/summer_v02/cast.png"
+  },
+  "styles": []
+}

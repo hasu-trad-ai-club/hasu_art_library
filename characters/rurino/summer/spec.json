@@ -1,0 +1,76 @@
+{
+  "id": "rurino",
+  "name": "大沢 瑠璃乃",
+  "roman": "Osawa Rurino",
+  "height_cm": 151,
+  "scarf": "red",
+  "socks": "white_calf",
+  "shoe_toe": "red",
+  "source_sha256": "ee81fbae8c7c656a5738789bd7c2c67948782f540cf43a7fa5005f64645eb698",
+  "sheet_sha256": "611630e76a98c84b343ffc942faffcb1940e2d03a945618e880fdbe65e14fd7f",
+  "gaze_three_quarter": "left",
+  "gaze_profile": "left",
+  "frames": {
+    "front": {
+      "box": [
+        15,
+        57,
+        299,
+        988
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "back": {
+      "box": [
+        324,
+        45,
+        600,
+        988
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "three_quarter": {
+      "box": [
+        631,
+        68,
+        1003,
+        440
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "profile": {
+      "box": [
+        641,
+        549,
+        991,
+        951
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    }
+  },
+  "revision": "summer_v02 / review",
+  "extra": "Flow v02 four-view sheet; formal head_front generated separately from the approved sheet, not an enlargement of the full-body drawing.",
+  "head_front_source_sha256": "8680c03eaac24863314245ff5e1f881be3784c8b40466913b40b55233080b597",
+  "head_front_box": [
+    14,
+    0,
+    914,
+    1000
+  ],
+  "head_front_size": [
+    576,
+    640
+  ]
+}

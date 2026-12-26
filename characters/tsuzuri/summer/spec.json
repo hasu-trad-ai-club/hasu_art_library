@@ -1,0 +1,76 @@
+{
+  "id": "tsuzuri",
+  "name": "夕霧 綴理",
+  "roman": "Yugiri Tsuzuri",
+  "height_cm": 171,
+  "scarf": "mint",
+  "socks": "white_calf",
+  "shoe_toe": "mint",
+  "source_sha256": "c488454f159dfbf4788ff69cf45924b4bfba686cc4b2cc65a2b18fb6c9461357",
+  "sheet_sha256": "90a98c36f6704ef4099d78df5aa4842bce38b44d1fc42098b999729b6ccac6fb",
+  "gaze_three_quarter": "left",
+  "gaze_profile": "left",
+  "frames": {
+    "front": {
+      "box": [
+        24,
+        45,
+        290,
+        1004
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "back": {
+      "box": [
+        311,
+        46,
+        580,
+        1003
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "three_quarter": {
+      "box": [
+        629,
+        26,
+        993,
+        503
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "profile": {
+      "box": [
+        642,
+        523,
+        980,
+        1004
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    }
+  },
+  "revision": "summer_v02 / review",
+  "extra": "Flow v02 four-view sheet; formal head_front generated separately from the approved sheet, not an enlargement of the full-body drawing.",
+  "head_front_source_sha256": "f8a0e6a1b1640bcb58574fc237432b54c124bc9c92be12373dd6ae8bd0dc75cf",
+  "head_front_box": [
+    14,
+    0,
+    914,
+    1000
+  ],
+  "head_front_size": [
+    576,
+    640
+  ]
+}

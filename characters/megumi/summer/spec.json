@@ -1,0 +1,76 @@
+{
+  "id": "megumi",
+  "name": "藤島 慈",
+  "roman": "Fujishima Megumi",
+  "height_cm": 160,
+  "scarf": "mint",
+  "socks": "white_ankle",
+  "shoe_toe": "mint",
+  "source_sha256": "e7e44bf23159baf09a086b08ee05dd0bc2746d78bd859181075f90c52f28e293",
+  "sheet_sha256": "6ba1d0fca74c2e7f733ad5c0737a414d93e6832e48becdacd0fe2f7fd8d9fee4",
+  "gaze_three_quarter": "right",
+  "gaze_profile": "right",
+  "frames": {
+    "front": {
+      "box": [
+        25,
+        51,
+        300,
+        990
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "back": {
+      "box": [
+        314,
+        55,
+        583,
+        990
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "three_quarter": {
+      "box": [
+        603,
+        50,
+        1007,
+        490
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    },
+    "profile": {
+      "box": [
+        597,
+        537,
+        994,
+        980
+      ],
+      "offset": [
+        6,
+        6
+      ]
+    }
+  },
+  "revision": "summer_v02 / review",
+  "extra": "Flow v02 four-view sheet; formal head_front generated separately from the approved sheet, not an enlargement of the full-body drawing.",
+  "head_front_source_sha256": "eaf5c2c97f3912a1cc8275ce62d4ba5a6c8a52f7da8bc17cc9952f0dc6873558",
+  "head_front_box": [
+    14,
+    0,
+    914,
+    1000
+  ],
+  "head_front_size": [
+    576,
+    640
+  ]
+}
