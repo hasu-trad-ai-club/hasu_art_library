@@ -19,6 +19,8 @@
 
 **修设定**：按本人目录的 [参考顺序](<characters/sayaka/winter/sheet_refs.json>) 结合 [补画说明](<characters/sayaka/winter/sheet_prompt.txt>) 使用。此顺序只用于补画人设，不是原始生成记录或单镜输入顺序。v01 [指导色卡](<styles/winter_v01/palette.png>) 和 [sRGB 色值](<styles/winter_v01/swatches.json>) 保留供核色，未重新取样。
 
+[对白表情补表 R02](styles/winter_v02/dialogue_r02/README.md) 提供花帆、沙耶香各六种日常表演和可直接引用的单格。**待审**，沿用原冬服定稿。
+
 ## 按需下载
 
 ```bash

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "revision": "winter_v02/dialogue_r02",
+  "status": "review",
+  "reviewer": null,
+  "date": "2026-12-29",
+  "parent": {
+    "revision": "winter_v02",
+    "commit": "315eeb629258cfd5ba50100e85cc4fd4f3000beb"
+  },
+  "allowed_use": "仅供团队私有仓内部表演试验与审阅。保留原角色定稿，不作公开转载或审批结论。",
+  "characters": {
+    "kaho": {
+      "id": "character/kaho/winter/dialogue_r02",
+      "manifest": "characters/kaho/winter/dialogue_r02/expressions.json",
+      "sha256": "dc6a2b4185b81c8738d0583949b930486d68dae49e1c6bd8e798eaf917a69a6e"
+    },
+    "sayaka": {
+      "id": "character/sayaka/winter/dialogue_r02",
+      "manifest": "characters/sayaka/winter/dialogue_r02/expressions.json",
+      "sha256": "5794216120a73662bb9891c6e5a2cd1f9b371cfb0e9e93c1f6b6f633b413e541"
+    }
+  }
+}
