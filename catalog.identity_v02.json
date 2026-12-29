@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "scope": "103 / アイデンティティ / Live 08",
+  "revision": "identity_v02",
+  "reviewer": "项目负责人",
+  "allowed_use": "本项目团队私有仓内部作画与校对，不公开转载，不含训练许可。",
+  "source": "Flow 图生图与本地校色、修绘。双人合表和裁片均来自两张已确认正身，不是独立新增人设。",
+  "assets": [
+    {
+      "id": "identity103/rurino/C",
+      "file": "characters/rurino/identity/front.jpg",
+      "sha256": "cedfb6c43a9c4518e91cdb148638e1da399f419a785cc7265af7955bc22beaef",
+      "size": [
+        848,
+        1264
+      ],
+      "scope": "character-front",
+      "confirmed_on": "2026-12-27",
+      "record": "characters/rurino/identity/identity.json",
+      "revision": "C",
+      "derived_from": {
+        "id": "rurino/B",
+        "sha256": "64807e18bbb876574fb6cda07c90f47df39fb68f0db272081901b1e911d9da34",
+        "location": "local-only"
+      },
+      "base_generation": {
+        "engine": "Flow",
+        "model": "nano2",
+        "aspect": "2:3",
+        "outputs": 2,
+        "selected": 2,
+        "prompt": "characters/rurino/identity/base_prompt.txt",
+        "prompt_sha256": "d970ff5349bf98df31f190e30a2361fbc7a39d64912d27da72c46aa351d8edc8",
+        "references": [
+          {
+            "id": "live08/R_01_front",
+            "role": "正身结构与站姿",
+            "sha256": "2c8f61e80eba46492cd4509ab8cb2a67b2433a506431fea419878950b6245f55",
+            "location": "local-only"
+          },
+          {
+            "id": "summer_v02/rurino_face",
+            "role": "五官",
+            "sha256": "5259eb3b8baea72a49d1503d6e0335c33bd45743fe11d8ad6cea3fadab2df6bf",
+            "location": "local-only"
+          },
+          {
+            "id": "db103/rurino_detail",
+            "role": "二维线色",
+            "sha256": "4a34d8cc06ce1bc4417a34d0163761e970de03bd3c8431c7b3b967209fd39fb7",
+            "location": "local-only"
+          },
+          {
+            "id": "live08/R_11_face",
+            "role": "发饰与盘发结构",
+            "sha256": "a9b311673e4091daabacef9fc0b15bf4bd39219a270a361ee7845d8d8eb15f53",
+            "location": "local-only"
+          },
+          {
+            "id": "live08/R_14_obi+R_16_cuff",
+            "role": "腰封、袖结与方坠",
+            "sha256": "9e17d215a67bdf005db78aae20818abb520fa34e5dd0141de22f752c6628d54e",
+            "location": "local-only"
+          }
+        ]
+      },
+      "generation": {
+        "engine": "Flow",
+        "model": "nano2",
+        "aspect": "2:3",
+        "outputs": 1,
+        "selected": 1,
+        "prompt": "characters/rurino/identity/front_prompt.txt",
+        "prompt_sha256": "24a64a265a9f11afe91546985791644eb3920f990995d2176ef0f2652e9b245c",
+        "references": [
+          {
+            "id": "rurino/B",
+            "role": "底稿：构图与衣装",
+            "sha256": "64807e18bbb876574fb6cda07c90f47df39fb68f0db272081901b1e911d9da34",
+            "location": "local-only"
+          },
+          {
+            "id": "db103/rurino_full",
+            "role": "局部色线、手指与平涂",
+            "sha256": "e9cd5e120927e3a83a1b291498714da3c07568040d75d8f404e011edaf0f6629",
+            "location": "local-only"
+          },
+          {
+            "id": "summer_v02/rurino_face",
+            "role": "五官",
+            "sha256": "5259eb3b8baea72a49d1503d6e0335c33bd45743fe11d8ad6cea3fadab2df6bf",
+            "location": "local-only"
+          },
+          {
+            "id": "live08/R_01_front",
+            "role": "衣装结构",
+            "sha256": "2c8f61e80eba46492cd4509ab8cb2a67b2433a506431fea419878950b6245f55",
+            "location": "local-only"
+          }
+        ]
+      },
+      "finish": "采用编辑输出 C，保留原始 JPEG。"
+    },
+    {
+      "id": "identity103/megumi/M01_silver",
+      "file": "characters/megumi/identity/front.png",
+      "sha256": "ea0b786c38aa3406dd82aa8aa25e25153667d086f8d41f29c007e578f37f0f0c",
+      "size": [
+        848,
+        1264
+      ],
+      "scope": "character-front",
+      "confirmed_on": "2026-12-27",
+      "record": "characters/megumi/identity/identity.json",
+      "revision": "M01_silver",
+      "derived_from": {
+        "id": "megumi/M01",
+        "sha256": "c51ce87570e9ae81b5dd72ab2405ac939dd78121ce916031442d142712b9c580",
+        "location": "local-only"
+      },
+      "generation": {
+        "engine": "Flow",
+        "model": "nano2",
+        "aspect": "2:3",
+        "outputs": 1,
+        "selected": 1,
+        "prompt": "characters/megumi/identity/front_prompt.txt",
+        "prompt_sha256": "ad79cb2ddd1a37b4391a88ede16ef8cb7b76d28d8c6d5fda74a84bd57fd98c78",
+        "references": [
+          {
+            "id": "live08/M_01_front",
+            "role": "衣装、头身比与造型",
+            "sha256": "893c04d9fb75eeb4a53c59d81b6ca2dbfccb1b709585c25af73e737264095d10",
+            "location": "local-only"
+          },
+          {
+            "id": "identity103/rurino/C",
+            "role": "线色、指形与平涂；不是慈的发饰和方坠",
+            "sha256": "cedfb6c43a9c4518e91cdb148638e1da399f419a785cc7265af7955bc22beaef",
+            "location": "catalog"
+          },
+          {
+            "id": "summer_v02/megumi_face",
+            "role": "慈的五官",
+            "sha256": "d592cdc3c874b3f3c83a659b6ae737365dbd341be3a0ef6aac563d96426da928",
+            "location": "local-only"
+          },
+          {
+            "id": "live08/M_11_face",
+            "role": "发型与领口",
+            "sha256": "720f5381c1cc944d4840a8dd3a4827586dada70b75bc818699905e33ce6eb3c9",
+            "location": "local-only"
+          }
+        ]
+      },
+      "finish": "生成稿的袖口四枚、裙前四枚方坠局部改为银白色，保留原明暗。以修正后的 PNG 为准。"
+    },
+    {
+      "id": "identity103/lineup",
+      "file": "styles/identity_v02/lineup.png",
+      "sha256": "b2e609a1928683f9c8d980b9cb90695a7695be70bfa6f382e90660e1b6d617b3",
+      "size": [
+        1560,
+        1540
+      ],
+      "scope": "design-comparison",
+      "confirmed_on": "2026-12-27",
+      "derived_from": [
+        "identity103/rurino/C",
+        "identity103/megumi/M01_silver"
+      ],
+      "transform": "仅比高：同一脚底线，151 cm 与 160 cm，7 px/cm；不用于确定镜头站位。"
+    },
+    {
+      "id": "identity103/costumes",
+      "file": "styles/identity_v02/costumes.png",
+      "sha256": "7e3b1c44cbd9b1c158df69640308eb23b8ae312187199d07a08d1beaa8efad28",
+      "size": [
+        1230,
+        1264
+      ],
+      "scope": "derived-reference",
+      "derived_from": [
+        "identity103/rurino/C",
+        "identity103/megumi/M01_silver"
+      ],
+      "crop_xyxy": [
+        [
+          117,
+          0,
+          732,
+          1264
+        ],
+        [
+          117,
+          0,
+          732,
+          1264
+        ]
+      ],
+      "transform": "RGB；左右依次裁切、横拼，不缩放。坐标右下不含。",
+      "parents_confirmed_on": "2026-12-27"
+    },
+    {
+      "id": "identity103/faces",
+      "file": "styles/identity_v02/faces.png",
+      "sha256": "29ccc71ce33634cf658dbde2b610fffee70be0618bfdc87c04478e818f6fcda3",
+      "size": [
+        750,
+        420
+      ],
+      "scope": "derived-reference",
+      "derived_from": [
+        "identity103/rurino/C",
+        "identity103/megumi/M01_silver"
+      ],
+      "crop_xyxy": [
+        [
+          238,
+          47,
+          613,
+          467
+        ],
+        [
+          238,
+          25,
+          613,
+          445
+        ]
+      ],
+      "transform": "RGB；左右依次裁切、横拼，不缩放。坐标右下不含。",
+      "parents_confirmed_on": "2026-12-27"
+    },
+    {
+      "id": "identity103/T02_G",
+      "file": "styles/identity_v02/T02_G.png",
+      "sha256": "4cdd09b14bb39cd705a32606e1ae63c8d5c92f9ae85c085662edc7c1f2b2e1c6",
+      "size": [
+        1360,
+        765
+      ],
+      "scope": "style-only",
+      "confirmed_on": "2026-12-28",
+      "revision": "G",
+      "derived_from": {
+        "id": "T02/F",
+        "sha256": "2d27d9b1ca5e4d36b73c388d5cf4b3a56a257396679b56192f2e391de4070dd3",
+        "location": "local-only"
+      },
+      "generation": {
+        "engine": "Flow",
+        "model": "nano2",
+        "aspect": "16:9",
+        "outputs": 2,
+        "selected": 2,
+        "prompt": "styles/identity_v02/T02_F_prompt.txt",
+        "prompt_sha256": "3c8b79a7c13e3fcc87f26164cf0614c306421ef415e4382e194f3ed0d9fa2cca",
+        "references": [
+          {
+            "id": "identity103/megumi/M01_silver",
+            "role": "发型与衣装",
+            "sha256": "ea0b786c38aa3406dd82aa8aa25e25153667d086f8d41f29c007e578f37f0f0c",
+            "location": "catalog"
+          },
+          {
+            "id": "T02/layout",
+            "role": "手腕与脸的位置，不继承轮廓或材质",
+            "sha256": "87620403d7880c1bf4301b2cef6f40e932dc4709698794fe509d2bfe1b0e4c25",
+            "location": "local-only"
+          }
+        ]
+      },
+      "finish": "F 为两张输出中的第二张；G 为本地重绘右手、补银白袖坠并调整发束、彩线和逆光后的画风基准。未确认动作、镜位或成片。"
+    }
+  ]
+}

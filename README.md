@@ -2,6 +2,8 @@
 
 跨镜头复用的角色、服装、画风、场景和道具由本仓维护。单镜布局与正式原画归 [103 期作品工程](<https://github.com/hasu-trad-ai-club/event_record_anime_103>)，通用提示词归 [工具链](<https://github.com/hasu-trad-ai-club/hasu_pipeline->)。
 
+**103 期《アイデンティティ》· Live 08**：[瑠璃乃 C、慈 M01 银白方坠版与实际提示词](<styles/identity_v02/README.md>) · [双人比高](<styles/identity_v02/lineup.png>) · [无字衣装](<styles/identity_v02/costumes.png>) · [慈 G 版画风](<styles/identity_v02/T02_G.png>) · [素材目录](<catalog.identity_v02.json>)。G 仅作画风基准。
+
 **103 期冬服 v02 · 六人人设已确认。** 五官和线色参考剧场版，发型、发饰及制服按 103 期。仅供团队内部制作；人设确认不代表某个镜头已通过，也不授予公开转载许可。
 
 [正脸](<styles/winter_v02/portraits.png>) · [斜面与纯侧](<styles/winter_v02/faces.png>) · [正身比高](<styles/winter_v02/lineup.png>) · [背身](<styles/winter_v02/backs.png>) · [无字合影](<styles/winter_v02/cast.png>) · [素材目录](<catalog.json>)
