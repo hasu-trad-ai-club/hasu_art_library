@@ -34,7 +34,13 @@ git lfs ls-files
 
 ## 登记一套素材
 
-1. 确认允许在团队私有仓内共享。未确认只登记标识和用途，不放原图、派生图或外链凭据。内部审阅不授予公开转载许可。
+1. 确认允许在本仓共享。未确认只登记标识和用途，不放原图、派生图或外链凭据。内部审阅不授予公开转载许可。
 2. 角色用 `characters/<id>/<costume>/`，视角采用 `front`、`back`、`three_quarter`、`profile`；场景和道具用 `environments/<id>/`、`props/<id>/`。人物自身左右与画面左右分开；不可镜像非对称饰品。
 3. 登记来源、修订、父资产、审核人和可用范围。作品按本仓提交锁定版本；不要将角色全身图复制进每个镜头。`review` 表示待审，只有作监批准后才改为 `approved`。
 4. 一套设定一个 PR，附改动点及受影响镜头。图片和分层源文件使用小写扩展名，按 [LFS 规则](<.gitattributes>) 跟踪。先检查 `git lfs status`，禁止用强制添加绕过 [白名单](<.gitignore>)。
+
+## 许可
+
+本仓原创文档、目录与制作文本按 [MITNC-1.1](<LICENSE>)（MIT + No Capture License，SPDX：`LicenseRef-MITNC-1.1`）许可。这是 source-available 许可，不是 OSI 开源许可；完整条款及排除范围见 [LICENSE](<LICENSE>)。
+
+**本许可不覆盖仓内角色形象、原片、参考素材或其他人拥有权利的内容**；这些素材仍归各权利人所有，使用前须另行确认授权。
