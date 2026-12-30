@@ -40,3 +40,7 @@ git lfs ls-files
 2. 角色用 `characters/<id>/<costume>/`，视角采用 `front`、`back`、`three_quarter`、`profile`；场景和道具用 `environments/<id>/`、`props/<id>/`。人物自身左右与画面左右分开；不可镜像非对称饰品。
 3. 登记来源、修订、父资产、审核人和可用范围。作品按本仓提交锁定版本；不要将角色全身图复制进每个镜头。`review` 表示待审，只有作监批准后才改为 `approved`。
 4. 一套设定一个 PR，附改动点及受影响镜头。图片和分层源文件使用小写扩展名，按 [LFS 规则](<.gitattributes>) 跟踪。先检查 `git lfs status`，禁止用强制添加绕过 [白名单](<.gitignore>)。
+
+## 对白表情补表许可
+
+[冬服对白补表 R02](styles/winter_v02/dialogue_r02/README.md) 中贡献者有权许可的原创部分采用 [MITNC-1.0（MIT + No Claude）](LICENSE-MITNC.md)。该许可不涵盖既有冬服定稿、原作角色、外部参考及其他第三方权利。补表仍待美术审核。
