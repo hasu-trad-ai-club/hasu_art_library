@@ -1,0 +1,124 @@
+{
+  "id": "character/sayaka/winter/dialogue_r02",
+  "status": "review",
+  "source": {
+    "tool": "imagegen (built-in)",
+    "prompt": "Make a supplementary production expression sheet for the exact same anime girl in all 4 uploaded production references. Images 1 and 2 are the approved model and uniform. Images 3 and 4 show the exact R04 expression drawing style to match. Add restrained conversational in-betweens for the morning bus dialogue with someone on screen RIGHT. LANDSCAPE 3:2 white canvas, exactly 3 columns and 2 rows of equal square cells. Six different isolated large bust drawings on paper-white. All the crowns, head contours and ribbons fit inside their own square. The tiny white gutters meet in straight clean lines. Zero visible grid, captions, symbols, text, hands, props or effects. Consistent size. Keep each panel's eyes and gaze unique. Bright neutral daylight, very fine tapered colored ink contours, airy flat two-tone cel shading, high-end hand-drawn Japanese TV anime. Her hair is deep navy indigo in exactly two low ponytails tied with short pale ice-blue ribbons under the ears. Only the character's anatomical LEFT ponytail falls forward, screen right when viewed from the front. There is a tiny beauty mark on the character's LEFT base of neck, screen right in a frontal view; when facing screen right hide it if obscured. Match bangs and braided temple detail. Preserve round luminous clear sky-blue gradient irises with a pale cyan lower crescent, upper eyelash spurs with three fine lower lashes. Soft oatmeal beige cardigan over wine-red winter sailor uniform, white sailor collar with two narrow golden stripes. Subtle mouth shapes, lips together or a tiny opening, no teeth. In reading order: 1 top left she glances up to screen right at someone standing, gentle surprise, eyebrows barely raised, lips slightly parted. 2 top middle she turns 35 degrees toward screen RIGHT, looking up, shy quiet questioning tiny open lips. 3 top right, chin dipped, eyes half lowered toward screen right, lips softly pressed in thought, quietly polite. 4 bottom left turned slightly toward screen right and nodding a polite goodbye, brief closed eyes and very small social smile, no blush. 5 bottom middle almost in profile facing screen RIGHT, serious level gaze, speaking a quiet matter-of-fact response with the lips just parted. 6 bottom right her first micro-smile toward screen RIGHT, clear open eyes, slightly tilted head, almost imperceptible upturn on closed lips, looks just a little disarmed. No exaggeration, no anger, no tears, no comedy or red cheeks. Strict face-size and color consistency.",
+    "refs": [
+      {
+        "id": "characters/sayaka/winter/head_front.png",
+        "sha256": "e050fd83f8fdedcb0542733bbf1909b945023a465890db33520ca36ca519ede4",
+        "in_parent": true
+      },
+      {
+        "id": "characters/sayaka/winter/three_quarter.png",
+        "sha256": "0777a45a8d7142486fec690818deb7ec8de46e57663e784e8ef0e97176829821",
+        "in_parent": true
+      },
+      {
+        "id": "Hasu_R04_Winter6_Acting/Expressions/02_Sayaka/01.png",
+        "sha256": "40936e0de49104029cbe58a992cc79ab312f782685c5a24436e070cad0aafbbf",
+        "in_parent": false
+      },
+      {
+        "id": "Hasu_R04_Winter6_Acting/Expressions/02_Sayaka/06.png",
+        "sha256": "718da4608d0b519943117c792cc9f9139a9bdff4a83db958a63d0eed66e65023",
+        "in_parent": false
+      }
+    ]
+  },
+  "sheet": {
+    "file": "sheet.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "4e5754230a91ca71f36184d8f89d35a9ae425bbc22f87be3300346156e2f61fc"
+  },
+  "cells": [
+    {
+      "id": "S1",
+      "file": "Asa_S1.png",
+      "sha256": "b28565f72090c88ef3b1328f2759558915e1ff78d2ffe2f97f7ca9fbebfbc134",
+      "box_xywh": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "title": "抬眼",
+      "cue": "坐姿向右上看，刚意识到有人搭话，呼吸停半拍。",
+      "used_in_r02_chain": true
+    },
+    {
+      "id": "S2",
+      "file": "Asa_S2.png",
+      "sha256": "eed14749d7b01cfaee1f3f6d886b622ddab51d57df2269277241e2242f56d9a3",
+      "box_xywh": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "title": "试探",
+      "cue": "眉峰轻抬，嘴唇微张，礼貌地问一句。",
+      "used_in_r02_chain": true
+    },
+    {
+      "id": "S3",
+      "file": "Asa_S3.png",
+      "sha256": "0f809884d12d5c6fe014fe5f6363a11e538f8286cc135a7f024a1037ec932c03",
+      "box_xywh": [
+        1024,
+        0,
+        512,
+        512
+      ],
+      "title": "迟疑",
+      "cue": "下巴微收，眼神移开后停住，唇线变平。",
+      "used_in_r02_chain": true
+    },
+    {
+      "id": "S4",
+      "file": "Asa_S4.png",
+      "sha256": "751c9d07bb749b8288e3d4b2806e057dc942f7c6173e2db0c192c370f04cc3f1",
+      "box_xywh": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "title": "告辞",
+      "cue": "轻轻闭眼点头，保留礼貌的微笑。",
+      "used_in_r02_chain": false
+    },
+    {
+      "id": "S5",
+      "file": "Asa_S5.png",
+      "sha256": "6cd9608d7f27401956e0ee74b523b7d67aa11c5e716f5573d0dc3e0b179bdbea",
+      "box_xywh": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "title": "平静应答",
+      "cue": "偏侧脸，右视，清楚但克制地说完，随后合口。",
+      "used_in_r02_chain": true
+    },
+    {
+      "id": "S6",
+      "file": "Asa_S6.png",
+      "sha256": "f16055ae7d92b5f10713cdb629568785d04f8458c66a554fc5b2ce60bb1dd2a7",
+      "box_xywh": [
+        1024,
+        512,
+        512,
+        512
+      ],
+      "title": "卸下防备",
+      "cue": "睁眼，头略偏一点，嘴角极小幅度上扬。",
+      "used_in_r02_chain": false
+    }
+  ]
+}

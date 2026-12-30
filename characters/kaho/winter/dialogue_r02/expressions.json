@@ -1,0 +1,124 @@
+{
+  "id": "character/kaho/winter/dialogue_r02",
+  "status": "review",
+  "source": {
+    "tool": "imagegen (built-in)",
+    "prompt": "Create a supplementary production expression sheet for the exact same one anime character shown in all four supplied production references. Images 1 and 2 are the approved neutral and three-quarter model and uniform. Images 3 and 4 are the exact R04 expression drawing style and iris detail to match. Main goal is the in-between, low intensity looks that were missing from a spring morning bus conversation. LANDSCAPE 3:2 canvas, exactly 3 columns and 2 rows of equal square white cells. Exactly six separate colored anime bust drawings, each the same scale, no outlines around the cells, just continuous clean white gutters both ways; no captions, marks, lettering, props, effects or hands. Keep all hair including crown and curl tips within its own cell; show the white sailor collar. Color in luminous neutral daylight, no warm tint or sunset. Fine tapered dark rose and brown contours, elegant clean 2-tone cel shading, natural peach hair, same heavy parted bangs, thin long side strands, ice-mint twin small bunny hair clips like ref 1, one at each temple, the remote clip naturally hidden in profile, neck-length layered peach hair and round clear jade green irises, mint lower rim, upper lash shape, pearl highlights. Small nose and pale skin, winter wine-red sailor uniform, crisp white collar with exactly two thin gold lines. Match her face proportions closely. Each mouth opening is tiny, smaller than a pupil in height. She is earnest and friendly, with a different subtle read in each panel. Reading order: 1 upper left, chest and face angled 25 degrees towards screen left, eyes looking down-left at a seated listener, mouth closed with a gentle minute smile. 2 upper middle, same girl in 3/4 looking left, mid-sentence a small soft open crescent mouth, bright friendly eyes. 3 upper right, chin dipped, gaze lowered to the left, pensive, lips together, fringe shading eyes, recalling something. 4 lower left, near frontal facing slightly screen left, a subtle intake of breath as the listener gets up, a tiny round open mouth, brows lifted gently at center, no big reaction, the iris still touches the upper eyelid. 5 lower middle, side three-quarter facing screen LEFT, looking up a little to her left, soft worried inner brows, asking a friend to stay, small parted lips, cheeks at rest. No distress or anger. 6 lower right, slight three-quarter toward screen LEFT, a quiet, closed-eye smile with a short delicate closed mouth curve, a relieved exhale. No comedy, no badges or blush marks, no jaw stretches, no teeth, no tears, no yelling. Maintain exquisite small differences between these everyday expressions.",
+    "refs": [
+      {
+        "id": "characters/kaho/winter/head_front.png",
+        "sha256": "ea45aa34e1f1ca8ef647c4465b4cee863053fdc153c192ce5dde7ee4c335ae7c",
+        "in_parent": true
+      },
+      {
+        "id": "characters/kaho/winter/three_quarter.png",
+        "sha256": "4ebc3ea1691aec10200fe52225a339934ba038d278bbd5fcc3fb38e7a687ec10",
+        "in_parent": true
+      },
+      {
+        "id": "Hasu_R04_Winter6_Acting/Expressions/01_Kaho/08.png",
+        "sha256": "9e6f2150fa0ba00afb645fb938b09ad03e5ab0e84ae39ed0a16fa74614582a95",
+        "in_parent": false
+      },
+      {
+        "id": "Hasu_R04_Winter6_Acting/Expressions/01_Kaho/09.png",
+        "sha256": "ac9fbfc8d2cd2990e16d6b6418969e386061a6d9356d04eb4904c137bd200bc0",
+        "in_parent": false
+      }
+    ]
+  },
+  "sheet": {
+    "file": "sheet.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "86d97cfe68fbee40ad2372134d66094a6ee5fcc789bdfc8da90c1f469263acf0"
+  },
+  "cells": [
+    {
+      "id": "K1",
+      "file": "Asa_K1.png",
+      "sha256": "2dd5dbccb3b838f9a06def8c73f6635c8adca144b62ebd183f7f5ff53b83a023",
+      "box_xywh": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "title": "听完再答",
+      "cue": "视线稍低，嘴角轻收，给对方说完的时间。",
+      "used_in_r02_chain": true
+    },
+    {
+      "id": "K2",
+      "file": "Asa_K2.png",
+      "sha256": "8628d31430f1f9d7127ac338806cbdec64632fc0fc59bbbfe740d799c17ec7b5",
+      "box_xywh": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "title": "期待",
+      "cue": "眼角先有笑意，轻声开口。下颌保持原有轮廓。",
+      "used_in_r02_chain": true
+    },
+    {
+      "id": "K3",
+      "file": "Asa_K3.png",
+      "sha256": "4afd4fc1e835cf790d304c76cdbbe3ebba93f00275030d7fab7e6e779dd968f4",
+      "box_xywh": [
+        1024,
+        0,
+        512,
+        512
+      ],
+      "title": "回想",
+      "cue": "垂眼，嘴唇自然合拢。不要加泪光或通红脸颊。",
+      "used_in_r02_chain": true
+    },
+    {
+      "id": "K4",
+      "file": "Asa_K4.png",
+      "sha256": "7d4780c33b9e9856bd9573bd3b63f92af728d01c4748c0716523e5ca97965827",
+      "box_xywh": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "title": "意外",
+      "cue": "视线先追上对方，眉梢小幅上提，短促小圆口。",
+      "used_in_r02_chain": true
+    },
+    {
+      "id": "K5",
+      "file": "Asa_K5.png",
+      "sha256": "b44404547b30c94faf1144fb4859e654d243d967252c4b965444c1d71444cac9",
+      "box_xywh": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "title": "挽留",
+      "cue": "微抬下巴，内眉微提，小幅开口。转入请求时收住惊讶。",
+      "used_in_r02_chain": true
+    },
+    {
+      "id": "K6",
+      "file": "Asa_K6.png",
+      "sha256": "d00802c17237b054037bf247354b3afc16fda33cca468a49054642d017068008",
+      "box_xywh": [
+        1024,
+        512,
+        512,
+        512
+      ],
+      "title": "闭眼浅笑",
+      "cue": "两眼同时合上，笑容收在一条短弧线上，发梢稍后落定。",
+      "used_in_r02_chain": true
+    }
+  ]
+}
